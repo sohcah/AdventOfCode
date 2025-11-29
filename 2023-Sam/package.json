@@ -33,5 +33,9 @@
     "chroma-js": "^2.4.2",
     "clipboardy": "^4.0.0",
     "fast-safe-stringify": "^2.1.1"
+  },
+  "volta": {
+    "node": "20.18.1",
+    "yarn": "4.0.2"
   }
 }

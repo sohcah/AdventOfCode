@@ -5,3 +5,6 @@ node_modules/
 cmake-build-debug/
 
 .DS_Store
+
+__pycache__/
+.history

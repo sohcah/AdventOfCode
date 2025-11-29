@@ -155,6 +155,17 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"25@workspace:days/25":
+  version: 0.0.0-use.local
+  resolution: "25@workspace:days/25"
+  dependencies:
+    "@types/pngjs": "npm:^6.0.4"
+    aocutils: "workspace:^"
+    pngjs: "npm:^7.0.0"
+    tsx: "npm:^4.6.0"
+  languageName: unknown
+  linkType: soft
+
 "2@workspace:days/2":
   version: 0.0.0-use.local
   resolution: "2@workspace:days/2"
@@ -870,6 +881,15 @@ __metadata:
   dependencies:
     undici-types: "npm:~5.26.4"
   checksum: c7d5ddbdbf3491e2363135c9611eb6bfae90eda2957279237fa232bcb29cd0df1cc3ee149d6de9915b754262a531ee2d57d33c9ecd58d763e8ad4856113822f3
+  languageName: node
+  linkType: hard
+
+"@types/pngjs@npm:^6.0.4":
+  version: 6.0.4
+  resolution: "@types/pngjs@npm:6.0.4"
+  dependencies:
+    "@types/node": "npm:*"
+  checksum: ffc8b96f86561289964012043ef517625252a99e9faeebe9d9f5492f53c995699981ec2e77d85966906f116866b9423792b34fbabc5ae3973ca09b727d131ebb
   languageName: node
   linkType: hard
 
@@ -3180,6 +3200,13 @@ __metadata:
     mlly: "npm:^1.2.0"
     pathe: "npm:^1.1.0"
   checksum: e17e1819ce579c9ea390e4c41a9ed9701d8cff14b463f9577cc4f94688da8917c66dabc40feacd47a21eb3de9b532756a78becd882b76add97053af307c1240a
+  languageName: node
+  linkType: hard
+
+"pngjs@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "pngjs@npm:7.0.0"
+  checksum: e843ebbb0df092ee0f3a3e7dbd91ff87a239a4e4c4198fff202916bfb33b67622f4b83b3c29f3ccae94fcb97180c289df06068624554f61686fe6b9a4811f7db
   languageName: node
   linkType: hard
 

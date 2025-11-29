@@ -104,9 +104,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"2023-Sam@workspace:.":
+"2023-Paul@workspace:.":
   version: 0.0.0-use.local
-  resolution: "2023-Sam@workspace:."
+  resolution: "2023-Paul@workspace:."
   dependencies:
     "@typescript-eslint/eslint-plugin": "npm:^6.13.1"
     "@typescript-eslint/parser": "npm:^6.13.1"
