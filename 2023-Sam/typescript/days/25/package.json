@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
-    "aocutils": "workspace:^"
+    "aocutils": "workspace:^",
+    "pngjs": "^7.0.0"
   },
   "devDependencies": {
+    "@types/pngjs": "^6.0.4",
     "tsx": "^4.6.0"
   }
 }

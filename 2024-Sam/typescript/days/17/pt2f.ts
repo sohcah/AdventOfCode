@@ -1,0 +1,108 @@
+import { output, loadLines } from "aocutils";
+
+const input = loadLines().map((i) => i.split(": ")[1]);
+const instructions = input[3].split(",").map(Number);
+
+// const a = [];
+
+// let
+let ans = 0;
+
+function recurse(ASoFar: number, index: number) {
+  if (index === instructions.length) {
+    console.log("RECURSED", ASoFar);
+    ans = ASoFar;
+    return true;
+  }
+  for (let A = 0; A < 8; A++) {
+    if ((A % 8 ^ 2 ^ 7 ^ Math.floor((ASoFar + A) / 2 ** (A % 8 ^ 2)) % 8) === instructions[instructions.length - 1 - index]) {
+      const out = recurse((ASoFar + A) * 8, index + 1);
+      if (out) return true;
+    }
+  }
+  return false;
+}
+
+// ans = 0;
+// outer: for (let i = instructions.length - 1; i >= 0; i--) {
+//   for (let A = 0; A < 8; A++) {
+//     if ((A % 8 ^ 2 ^ 7 ^ Math.floor((ans + A) / 2 ** (A % 8 ^ 2)) % 8) === instructions[i]) {
+//       // a.push(A);
+//       console.log("A", A);
+//       console.log(ans);
+//       ans += A;
+//       ans *= 8;
+//       continue outer;
+//     }
+//   }
+//   console.log("AAA", i);
+//   process.exit(1);
+// }
+console.log("R", recurse(0, 0));
+
+// console.log(a);
+//
+// let ans = 0;
+// for (const A of a.toReversed()) {
+//   ans += A;
+//   ans *= 8;
+// }
+
+
+{
+  let A = ans;
+  let index = 0;
+  do {
+    A = Math.floor(A / 2 ** 3); // adv 3
+    console.log(index, A, A % 8 ^ 2 ^ 7 ^ Math.floor(A / 2 ** (A % 8 ^ 2)) % 8, instructions[index++])
+    // if (out()) continue registerALoop; // out 5
+  } while (A !== 0); // jnz 0
+}
+
+// let ans = 0;
+
+// let ans = 0;
+// let max = 0;
+// registerALoop: for (let registerAValue = 8 ** 15; registerAValue < 8 ** 15 + 1_000_000_000; registerAValue++) {
+//   let A = registerAValue;
+//   const B = 0;
+//   const C = 0;
+//   let outIndex = 0;
+//
+//   if (registerAValue % 10_000_000 === 0) console.log(registerAValue);
+//
+//   const out = (num: number) => {
+//     if (registerAValue === 527) console.log(num, instructions[outIndex]);
+//     if (num !== instructions[outIndex]) return true;
+//     outIndex++;
+//     if (outIndex >= max) {
+//       max = outIndex;
+//       console.log(registerAValue, "MAX", max, "OF", instructions.length);
+//     }
+//     return false;
+//   };
+//
+//   // let count = 0;
+//   // do {
+//   //   A = Math.floor(A / 2 ** 3); // adv 3
+//   //   count++;
+//   // } while (A !== 0);
+//   //
+//   // // console.log(count);
+//   //
+//   // if (count !== instructions.length) continue;
+//
+//   // console.log("past counter");
+//
+//   do {
+//     A = Math.floor(A / 2 ** 3); // adv 3
+//     if (out(A % 8 ^ 2 ^ 7 ^ Math.floor(A / 2 ** (A % 8 ^ 2)) % 8)) continue registerALoop; // out 5
+//   } while (A !== 0); // jnz 0
+//
+//   if (outIndex === instructions.length) {
+//     ans = registerAValue;
+//     break;
+//   }
+// }
+
+output(ans).forActual(0x56AE937C9E078);

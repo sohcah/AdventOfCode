@@ -1,4 +1,6 @@
 // A couple of magic percentages
+import * as fs from "fs";
+
 const GENERAL_CUTOFF = 0.8;
 const EARLY_CUTOFF = 0.5;
 
@@ -12,8 +14,10 @@ const connectionsList = loadLines()
 const connections: Record<string, string[]> = {};
 for (const conn of connectionsList) {
   connections[conn[0]] ??= [];
-  connections[conn[1]] ??= [];
   connections[conn[0]].push(conn[1]);
+}
+for (const conn of connectionsList) {
+  connections[conn[1]] ??= [];
   connections[conn[1]].push(conn[0]);
 }
 
@@ -48,6 +52,7 @@ for (let i = 0; i < 10; i++) {
   const paths = Object.values(minPaths);
   if (paths.length < Object.values(connections).length) {
     ans = paths.length * (Object.values(connections).length - paths.length);
+    fs.writeFileSync("paths.txt", Object.keys(minPaths).join(","));
     break;
   }
   const joins = new CountedSet<string>();

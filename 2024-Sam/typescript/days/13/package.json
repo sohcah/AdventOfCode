@@ -1,0 +1,11 @@
+{
+  "name": "13",
+  "version": "1.0.0",
+  "dependencies": {
+    "aocutils": "workspace:^",
+    "nerdamer-prime": "^1.2.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.6.0"
+  }
+}
