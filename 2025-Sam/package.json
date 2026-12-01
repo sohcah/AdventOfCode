@@ -1,0 +1,41 @@
+{
+  "name": "@sohcah/aoc2025",
+  "packageManager": "yarn@4.5.3",
+  "type": "module",
+  "scripts": {
+    "ts:test": "AOCLANG=typescript AOCTEST=true bun scripts/go.ts",
+    "ts:start": "AOCLANG=typescript bun scripts/go.ts",
+    "ts:all": "AOCLANG=typescript bun scripts/runAll.ts",
+    "ts:all-test": "AOCLANG=typescript AOCTEST=true bun scripts/runAll.ts",
+    "ts:utils-build": "cd typescript && yarn workspace aocutils build && cd ..",
+    "ts:lint": "cd typescript && yarn lint && cd ..",
+    "tsnode:test": "AOCLANG=typescriptnode AOCTEST=true bun scripts/go.ts",
+    "tsnode:start": "AOCLANG=typescriptnode bun scripts/go.ts",
+    "tsnode:all": "AOCLANG=typescriptnode bun scripts/runAll.ts",
+    "tsnode:all-test": "AOCLANG=typescriptnode AOCTEST=true bun scripts/runAll.ts",
+    "rs:test": "AOCLANG=rust AOCTEST=true bun scripts/go.ts",
+    "rs:start": "AOCLANG=rust bun scripts/go.ts",
+    "rs:all": "AOCLANG=rust bun scripts/runAll.ts",
+    "rs:all-test": "AOCLANG=rust AOCTEST=true bun scripts/runAll.ts",
+    "py:test": "AOCLANG=python AOCTEST=true bun scripts/go.ts",
+    "py:start": "AOCLANG=python bun scripts/go.ts",
+    "py:all": "AOCLANG=python bun scripts/runAll.ts",
+    "py:all-test": "AOCLANG=python AOCTEST=true bun scripts/runAll.ts",
+    "bench": "BENCHMARK=true bun scripts/runAll.ts"
+  },
+  "devDependencies": {
+    "@types/chroma-js": "^2",
+    "@types/node": "^20.10.4",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chroma-js": "^2.4.2",
+    "clipboardy": "^4.0.0",
+    "fast-safe-stringify": "^2.1.1"
+  },
+  "volta": {
+    "node": "22.11.0",
+    "yarn": "4.5.3"
+  }
+}

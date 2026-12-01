@@ -1,0 +1,13 @@
+{
+  "name": "6",
+  "version": "1.0.0",
+  "dependencies": {
+    "aocutils": "workspace:^"
+  },
+  "devDependencies": {
+    "tsx": "^4.6.0"
+  },
+  "volta": {
+    "extends": "../../package.json"
+  }
+}
